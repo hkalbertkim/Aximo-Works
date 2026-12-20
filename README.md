@@ -13,9 +13,21 @@
   <img src="https://img.shields.io/badge/mode-SingleFounder-orange" alt="Mode">
 </p>
 
+
+# AXIMO
+
+AXIMO is a deterministic execution operating system with explicit task approval, audit logs, and measurable execution pressure. Start with the current state and system documentation to understand the operating model.
+
+- [Current state](#current-state--execution-os-v1)
+- [How the system works](#how-the-system-works)
+- [Control loop](#control-loop)
+- [Architecture](#architecture)
+- [Roadmap](#roadmap)
+- [Documentation](#documentation)
+
 ---
 
-# Why AXIMO Exists
+## Why AXIMO Exists
 
 Most small companies do not collapse because of lack of intelligence.
 
@@ -47,7 +59,7 @@ AXIMO exists to replace emotional pressure with structural pressure.
 
 ---
 
-# What AXIMO Is
+## What AXIMO Is
 
 AXIMO is **not** a productivity app.  
 It is not a chat assistant.  
@@ -70,7 +82,7 @@ Autonomy is enforced structure.
 
 ---
 
-# Current State — Execution OS v1
+## Current State — Execution OS v1
 
 AXIMO is currently operating in:
 
@@ -91,9 +103,9 @@ It is a functioning execution loop.
 
 ---
 
-# How the System Works
+## How the System Works
 
-## 1. Explicit State Machine
+### 1. Explicit State Machine
 
 Every task exists in one of four states:
 
@@ -112,7 +124,7 @@ Nothing disappears silently.
 
 ---
 
-## 2. Approval Gate
+### 2. Approval Gate
 
 Execution cannot proceed without approval.
 
@@ -124,7 +136,7 @@ This removes ambiguity:
 
 ---
 
-## 3. Audit Layer
+### 3. Audit Layer
 
 All structural transitions are logged in `task_events`.
 
@@ -143,7 +155,7 @@ It is structural memory.
 
 ---
 
-## 4. Execution Pressure (P2 Model)
+### 4. Execution Pressure (P2 Model)
 
 AXIMO calculates dynamic execution pressure:
 
@@ -180,7 +192,7 @@ Pressure becomes structural — not emotional.
 
 ---
 
-# Control Loop
+## Control Loop
 
 Founder  
 → Task created  
@@ -199,7 +211,7 @@ The system applies consistent pressure.
 
 ---
 
-# Architecture
+## Architecture
 
 Backend:
 - FastAPI
@@ -229,27 +241,27 @@ https://meeting.aximo.works
 
 ---
 
-# Roadmap
+## Roadmap
 
-## Phase 1 — Execution Pressure (Complete)
+### Phase 1 — Execution Pressure (Complete)
 - Deterministic approval gate
 - Explicit rejected state
 - Audit trail
 - Pressure scoring
 - Scheduled escalation
 
-## Phase 2 — Multi-Operator Mode
+### Phase 2 — Multi-Operator Mode
 - Owner-based segmentation
 - Escalation hierarchy
 - Delay detection logic
 - Overdue forced inclusion
 
-## Phase 3 — Transparency Layer
+### Phase 3 — Transparency Layer
 - Execution analytics
 - Behavioral pattern detection
 - Risk heatmaps
 
-## Phase 4 — Autonomous Company OS
+### Phase 4 — Autonomous Company OS
 
 The ultimate goal:
 
@@ -261,18 +273,18 @@ Execution Pressure → Transparency → Automation → Autonomy.
 
 ---
 
-# Documentation
+## Documentation
 
-- `docs/aximo/specs/` — System specifications  
-- `docs/aximo/skills/` — Skill contracts  
-- `docs/runbooks/` — Operational guides  
-- `docs/reports/` — Context snapshots  
+- [docs/aximo/specs/](docs/aximo/specs/) — System specifications  
+- [docs/aximo/skills/](docs/aximo/skills/) — Skill contracts  
+- [docs/runbooks/](docs/runbooks/) — Operational guides  
+- [docs/reports/](docs/reports/) — Context snapshots  
 
 ---
 
-# License
+## License
 
-This project is source-available under the Business Source License 1.1 (BSL 1.1).
+This project is source-available under the Business Source License 1.1 (BSL 1.1). See [LICENSE](LICENSE).
 
 Internal use and evaluation permitted.  
 No competing hosted service prior to Change Date.
